@@ -68,6 +68,7 @@ public class login  extends browseropen  {
 	        // CALLING the static method from TestString class
 	        String result = TestString.removeThenAdd(text, "efforts");
 	        System.out.println(result);
+		 System.out.println("subhash hogale");
 	}
 	
 	
